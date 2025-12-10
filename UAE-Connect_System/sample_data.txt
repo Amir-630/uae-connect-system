@@ -1,0 +1,49 @@
+CONTRIBUTOR,IND001,Ahmed Al Mansouri,INDIVIDUAL,Dubai,Education Technology,youth development,innovation
+CONTRIBUTOR,IND002,Fatima Al Qasimi,INDIVIDUAL,Abu Dhabi,Environmental Science,community outreach,climate action
+CONTRIBUTOR,IND003,Khalid Al Shamsi,INDIVIDUAL,Sharjah,Community Development,public health,public service
+CONTRIBUTOR,IND004,Maryam Al Zaabi,INDIVIDUAL,Dubai,Healthcare,elderly care,preventive care
+CONTRIBUTOR,IND005,Omar Al Rashid,INDIVIDUAL,Abu Dhabi,Technology,digital literacy,artificial intelligence
+CONTRIBUTOR,IND006,Aisha Al Mehairi,INDIVIDUAL,Sharjah,Education,child development,early childhood
+CONTRIBUTOR,IND007,Yousef Al Nuaimi,INDIVIDUAL,Ajman,Agriculture,food security,organic farming
+CONTRIBUTOR,IND008,Latifa Al Tunaiji,INDIVIDUAL,Ras Al Khaimah,Arts and Culture,heritage,traditional arts
+CONTRIBUTOR,IND009,Saeed Al Mazroui,INDIVIDUAL,Fujairah,Sports and Recreation,fitness,team sports
+CONTRIBUTOR,IND010,Noura Al Dhaheri,INDIVIDUAL,Umm Al Quwain,Social Work,mental health,counseling
+CONTRIBUTOR,NGO001,Green UAE Foundation,NGO,Dubai,150,Environment,environment,sustainability,climate change,conservation,renewable energy
+CONTRIBUTOR,NGO002,Education for All,NGO,Abu Dhabi,80,Education,education,youth development,literacy,digital skills,digital literacy
+CONTRIBUTOR,NGO003,Health First UAE,NGO,Sharjah,60,Health,health,medical,prevention,awareness,health education
+CONTRIBUTOR,NGO004,Community Builders,NGO,Dubai,45,Social Welfare,social welfare,community,family support,poverty alleviation
+CONTRIBUTOR,NGO005,Cultural Heritage Society,NGO,Abu Dhabi,30,Cultural,cultural,arts,heritage,tradition,historical preservation
+CONTRIBUTOR,NGO006,Tech for Good,NGO,Dubai,75,Technology,technology,innovation,digital inclusion,coding
+CONTRIBUTOR,NGO007,Animal Welfare UAE,NGO,Sharjah,40,Environment,environment,animals,conservation,wildlife
+CONTRIBUTOR,NGO008,Youth Empowerment Network,NGO,Abu Dhabi,55,Education,youth development,career,mentorship,leadership
+CONTRIBUTOR,SCH001,Dubai International School,SCHOOL,Dubai,1200,Education,education,stem,arts,sports,international education
+CONTRIBUTOR,SCH002,Abu Dhabi STEM Academy,SCHOOL,Abu Dhabi,800,Education,education,technology,science,math,robotics
+CONTRIBUTOR,SCH003,Sharjah Community College,SCHOOL,Sharjah,600,Education,education,vocational,skills,practical skills
+CONTRIBUTOR,SCH004,Al Ain Youth Center,SCHOOL,Al Ain,400,Education,education,youth development,sports,youth engagement
+CONTRIBUTOR,SCH005,Ras Al Khaimah Technical Institute,SCHOOL,Ras Al Khaimah,350,Education,education,technology,vocational,technical training
+CONTRIBUTOR,GOV001,Dubai Community Development,GOVERNMENT,Dubai,50,Social Welfare,social welfare,community,public service,social justice
+CONTRIBUTOR,GOV002,Abu Dhabi Environmental Agency,GOVERNMENT,Abu Dhabi,75,Environment,environment,conservation,sustainability,ecological balance
+CONTRIBUTOR,GOV003,Sharjah Health Authority,GOVERNMENT,Sharjah,60,Health,health,medical,public health,healthcare access
+CONTRIBUTOR,GOV004,UAE Ministry of Education,GOVERNMENT,Abu Dhabi,100,Education,education,policy,development,educational reform
+CONTRIBUTOR,GOV005,Dubai Sports Council,GOVERNMENT,Dubai,40,Sports,sports,youth,fitness,community,active lifestyle
+CONTRIBUTOR,CORP001,Tech Solutions UAE,CORPORATE,Dubai,200,Technology,technology,innovation,digital transformation,digital innovation
+CONTRIBUTOR,CORP002,Sustainable Builders,CORPORATE,Abu Dhabi,150,Environment,environment,construction,sustainability,green technology
+CONTRIBUTOR,CORP003,Healthcare Partners,CORPORATE,Sharjah,120,Health,health,medical,wellness,medical research
+CONTRIBUTOR,CORP004,Education Innovations,CORPORATE,Dubai,80,Education,education,technology,learning,online learning
+CONTRIBUTOR,CORP005,Community Bank UAE,CORPORATE,Abu Dhabi,180,Social Welfare,social welfare,finance,inclusion,financial literacy
+CONTRIBUTOR,IND100,Amir,INDIVIDUAL,Abu Dhabi,Technology,education,health
+PROJECT,PROJ001,Digital Literacy Program,EDUCATION,Dubai,Teaching digital skills to youth and elderly across Dubai communities
+PROJECT,PROJ002,Clean UAE Campaign,ENVIRONMENT,Abu Dhabi,National environmental cleanup and awareness campaign
+PROJECT,PROJ003,Youth Mentorship Initiative,SOCIAL_WELFARE,Sharjah,Mentoring program connecting professionals with young adults
+PROJECT,PROJ004,Smart City Solutions,TECHNOLOGY,Dubai,Developing technology solutions for urban challenges
+PROJECT,PROJ005,Cultural Heritage Preservation,CULTURAL,Abu Dhabi,Documenting and preserving UAE cultural traditions
+PROJECT,PROJ006,Community Health Screenings,HEALTH,Sharjah,Free health checkups and medical awareness campaigns
+PROJECT,PROJ007,Sports for All,SPORTS,Dubai,Promoting sports and physical activities across all age groups
+PROJECT,PROJ008,Food Security Initiative,ENVIRONMENT,Al Ain,Urban farming and food sustainability programs
+PROJECT,PROJ009,Senior Care Program,SOCIAL_WELFARE,Abu Dhabi,Support services and companionship for elderly citizens
+PROJECT,PROJ010,STEM Education Drive,EDUCATION,Dubai,Promoting science and technology education in schools
+PROJECT,PROJ011,Green Buildings Initiative,ENVIRONMENT,Dubai,Sustainable construction and energy efficiency programs
+PROJECT,PROJ012,Mental Health Awareness,HEALTH,Sharjah,Mental health workshops and support services
+PROJECT,PROJ013,Women Empowerment,EDUCATION,Abu Dhabi,Skills development and career guidance for women
+PROJECT,PROJ014,Disaster Relief Network,SOCIAL_WELFARE,Dubai,Emergency response and community support system
+PROJECT,PROJ015,Digital Inclusion,TECHNOLOGY,Sharjah,Bridging the digital divide in underserved communities
